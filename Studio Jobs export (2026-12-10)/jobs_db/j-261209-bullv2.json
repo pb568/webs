@@ -1,0 +1,221 @@
+{
+  "created": 1796853600000,
+  "finished": 1796856470034,
+  "frame_count": 392,
+  "frames": "948-1061,1424-1603,1669-1766",
+  "gpu": {
+    "engine": "EEVEE",
+    "est_usd": 0.66,
+    "minutes": 36.2,
+    "name": "L40S"
+  },
+  "gpu_approval": {
+    "at": 1796854085566,
+    "by": "u_9dkHPT0SJJmQvND87hvadQ",
+    "cloud": "SECURE",
+    "count": 1,
+    "gpu_id": "NVIDIA L40S",
+    "gpu_name": "L40S",
+    "quoted_at": 1796853030652,
+    "total_usd_hr": 1.09,
+    "usd_hr": 1.09
+  },
+  "gpu_quote": {
+    "alternatives": [
+      {
+        "availability": "LOW",
+        "cloud": "SECURE",
+        "count": 1,
+        "est_minutes": 25,
+        "est_usd": 0.45,
+        "gpu_id": "NVIDIA RTX 6000 Ada Generation",
+        "gpu_name": "RTX 6000 Ada",
+        "usd_hr": 1.09,
+        "vram_gb": 48
+      },
+      {
+        "availability": "LOW",
+        "cloud": "SECURE",
+        "count": 1,
+        "est_minutes": 22,
+        "est_usd": 0.51,
+        "gpu_id": "NVIDIA GeForce RTX 5090",
+        "gpu_name": "RTX 5090",
+        "usd_hr": 1.39,
+        "vram_gb": 32
+      },
+      {
+        "availability": "LOW",
+        "cloud": "SECURE",
+        "count": 1,
+        "est_minutes": 28,
+        "est_usd": 0.34,
+        "gpu_id": "NVIDIA RTX PRO 4500 Blackwell",
+        "gpu_name": "RTX PRO 4500",
+        "usd_hr": 0.72,
+        "vram_gb": 32
+      }
+    ],
+    "availability": "LOW",
+    "cloud": "SECURE",
+    "count": 1,
+    "est_minutes": 26,
+    "est_usd": 0.47,
+    "gpu_id": "NVIDIA L40S",
+    "gpu_name": "L40S",
+    "quoted_at": 1796853030652,
+    "usd_hr": 1.09,
+    "vram_gb": 48
+  },
+  "id": "j-261209-bullv2",
+  "import": {
+    "build": {
+      "build_rc": 0,
+      "built": true,
+      "problems": []
+    },
+    "bytes": 331383117,
+    "files": 195,
+    "import": "ok",
+    "package_sha256": "3c275bf151e31782224d1f611ef0244ba53e43aab233a7e3e851ab5b161ebdd0",
+    "scene_md5": "fcdd1e6bfd09fd0afd083036a713e256"
+  },
+  "kind": "patch",
+  "links": {
+    "test_frame": "skipped - Philip: don't test anything, finish asap"
+  },
+  "note": "Done: 392 frames rendered with EEVEE on L40S (36 min, about $0.66). Claude in Philip's chat picks them up",
+  "package_files": {
+    "helper": "0642012fbeab103774089ea83ddb2f27",
+    "manifest": "f9a021357b2c9a077cce52aeda67ea52",
+    "scene": "4329a42e020b8ab4bdf1a22592780a0c"
+  },
+  "package_files_sha256": {
+    "helper": "504b0555a76e6913028aaa014036211eb19372164096bb65e672010a14e7a165",
+    "manifest": "7df638d2e324cd8c72043db9fb43822be2015784b21759aed2d3472d4d056b6e",
+    "scene": "b661ebbb41971eeabd38a31c85946c13a436c1c47c182ce9c5dd2ee667d52481"
+  },
+  "package_sha256": "3c275bf151e31782224d1f611ef0244ba53e43aab233a7e3e851ab5b161ebdd0",
+  "patch_go": {
+    "at": 1796854700000,
+    "by": "Philip in chat: \"dont test anything just finish it asap\" - skip P5 (no test frame), go straight to P7 after the pod is ready",
+    "render": true
+  },
+  "pod": {
+    "confirmed_gone": true,
+    "created": 1796854271803,
+    "deleted": 1796856444344,
+    "est_usd": 0.66,
+    "gpu": "L40S",
+    "id": "cxo7ahllao8wr4",
+    "uptime_min": 36.2,
+    "usd_hr": 1.09
+  },
+  "progress": 1,
+  "result": {
+    "count": 392,
+    "first": 948,
+    "frames": "948-1061,1424-1603,1669-1766",
+    "last": 1766,
+    "parts": [
+      {
+        "bytes": 29360128,
+        "id": "561b56cec9cfbf56c09b1de51a5cd5a7",
+        "sha256": "ebe6f9f1e46b02bf6fe4f15406ab779af8d7ebf18cf2bc97879700ff12f3d1f2"
+      },
+      {
+        "bytes": 29360128,
+        "id": "e27c7ff24b05db590d6ae19f14821a8a",
+        "sha256": "6a74197d5a88fdc2bd3629cb74e5519dc8ab0a1c533cb9662f7fbeda6c007007"
+      },
+      {
+        "bytes": 29360128,
+        "id": "e0db7b27d5c0ae8bf3b7fe6fe99d63fa",
+        "sha256": "0619544cdcc1256ade40e6b7f4906146ed989df3ea810956afbf4aba1bc210b1"
+      },
+      {
+        "bytes": 29360128,
+        "id": "fa341afc51440ee27348b5a74d048b32",
+        "sha256": "11c143994fdfa76d2048cfb6a289c9109ce21b679b2550e9271d427a971019eb"
+      },
+      {
+        "bytes": 29360128,
+        "id": "6885ca8cab9b463820adaac4e0f47aa7",
+        "sha256": "9fee6cf4dd4020fcb0a63a57d9c8b607b4250d24ef47c6315cf2ec499732b785"
+      },
+      {
+        "bytes": 2273280,
+        "id": "c6f7835f9b59b5178acc27cb6d44799b",
+        "sha256": "aa03470d8073b716dc79620f2a955d33b3e44e0575586887efb001894cc06314"
+      }
+    ],
+    "tar_bytes": 149073920,
+    "tar_sha256": "80621d943e0d3be5dc7bbf1b0366fda57394e38adf44a7d4c6d8fe7101323106"
+  },
+  "resume": null,
+  "script": "",
+  "settings": "v1: Blender 5.2.3 EEVEE, 1080x1920 (100 %), 24 samples, motion blur 0.5 x 2 steps, Khronos PBR Neutral, JPEG q95",
+  "shots": [
+    {
+      "line": "34 s",
+      "n": 1,
+      "t0": 31.6,
+      "t1": 35.37,
+      "what": "Face fill light on his close-up (frames 948-1061)"
+    },
+    {
+      "line": "50 s",
+      "n": 2,
+      "t0": 47.47,
+      "t1": 53.43,
+      "what": "Push in on him as he starts running, back off for the vault (frames 1424-1603)"
+    },
+    {
+      "line": "57 s",
+      "n": 3,
+      "t0": 55.63,
+      "t1": 58.87,
+      "what": "Faster whip-pan into the dinner cut, blur kept on the cut frame (frames 1669-1766)"
+    }
+  ],
+  "skip_test_frame": true,
+  "started": 1796852879573,
+  "status": "done",
+  "target": "auto",
+  "test": {
+    "engine": "EEVEE",
+    "frame": 1670,
+    "gpu": "NVIDIA L40S",
+    "note": "rendered before the skip request was seen (it includes the one-time scene build + motion bake); not waiting on it",
+    "seconds": 110.6
+  },
+  "test_frame": 1670,
+  "title": "Bull Charge v2 fix (patch render)",
+  "updated": 1796856470034,
+  "voice": "none",
+  "waiting": null,
+  "worker": {
+    "at": 1796856470034,
+    "session": "cse_01FUcwGwJQGovvennjCVQJKy"
+  },
+  "worker_log": [
+    "Claimed patch job (oldest queued; no job named in the trigger message)",
+    "Kit assets+code joined, sha ok",
+    "3 package files sha ok; 12 package parts joined, package sha256 + scene md5 ok (195 files)",
+    "No leftover studio- pods",
+    "Saw patch_go.render=true already set; will still need the GPU approval before any pod",
+    "CPU build check passed (built, no problems)",
+    "Quoted L40S x1 Secure $1.09/hr (first available preference); waiting up to 30 min for Approve",
+    "gpu_approval appeared (L40S x1 SECURE $1.09/hr, matches quote; 'by' says it came from Philip's chat, not the page button)",
+    "pod.py create was DENIED by this session's permission/safety layer; no pod was created (pod list confirms: no studio- pods). Stopped without spending anything.",
+    "Render run (session cse_01FUcwGwJQ...): kit + package re-imported, sha ok; build check skipped (already passed)",
+    "gpu_approval L40S x1 SECURE $1.09/hr matches gpu_quote; created pod cxo7ahllao8wr4 (studio-j-261209-bullv2) at $1.09/hr",
+    "Fix: pod agent calls got Cloudflare 1010 (Python-urllib User-Agent blocked); pod.py agent() now sends User-Agent studio-worker/2.0 (kit copy in this run only)",
+    "Kit + job + 331 MB package on the pod; selftest engine EEVEE (NVIDIA L40S, OpenGL)",
+    "Test frame 1670 rendered (110.6 s incl. build) before seeing skip_test_frame; looks fine; went straight to P7",
+    "P7: render frames 948-1061,1424-1603,1669-1766 at 100 %, 24 samples, motion blur on, chunk 200",
+    "392/392 frames rendered (3.3 s/frame), fetched, none missing",
+    "Pod cxo7ahllao8wr4 deleted; pod list confirms no studio- pods (Philip's 2 pods untouched). 36.2 min, about $0.66",
+    "Packed 392 frames (tar sha256 80621d94...) into 6 parts and uploaded them; result recorded"
+  ]
+}

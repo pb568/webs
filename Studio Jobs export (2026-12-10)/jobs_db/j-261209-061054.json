@@ -1,0 +1,65 @@
+{
+  "created": 1796796654487,
+  "duration": 11.97,
+  "finished": 1796804417194,
+  "id": "j-261209-061054",
+  "links": {
+    "episode": "/_blob/920a2689636a07c92a408e672efd32d9",
+    "kit_fix": "/_blob/ed5897c2881c40534f25401dc4db3ac2",
+    "plan": "/_blob/ead6221c03594a0745d46fa55a496f65",
+    "preview": "/_blob/d00d686df97e60e963e97305a7e92bd1",
+    "report": "/_blob/a936ad058b08e220b106e6b59711d611",
+    "scene": "/_blob/9f8a7393314a8f1e7ec11adafeca3a02",
+    "scene_cfg": "/_blob/f626f210634ffda4aefe8c4a83ec38ad",
+    "sheet": "/_blob/e98466751d38c247c63192a984d71425",
+    "timeline": "/_blob/b2d86f6d702efe12f184f2ea7166e368",
+    "video": "/_blob/7181b0594fca030baf681177abd06774"
+  },
+  "note": "Finished: 12.0 s video, checks passed",
+  "progress": 1,
+  "script": "If you want to win the backyard trick-shot contest, you only get one kick! So you line up the football and blast it at the tower of crates! And every single crate goes flying!",
+  "shots": [
+    {
+      "line": "If you want to win the backyard trick-shot contest, you only get one kick!",
+      "n": 1,
+      "t0": 0,
+      "t1": 4.33,
+      "what": "Hook: hero walks toward camera from the crate tower, then points at the viewer"
+    },
+    {
+      "line": "So you line up the football and blast it at the tower of crates!",
+      "n": 2,
+      "t0": 4.33,
+      "t1": 7.83,
+      "what": "Hero turns to line up, runs up and kicks (low 3/4 front), camera follows the lob"
+    },
+    {
+      "line": "And every single crate goes flying!",
+      "n": 3,
+      "t0": 7.83,
+      "t1": 11.95,
+      "what": "Ball drops into the tower, every crate flies; hero turns to camera and cheers"
+    }
+  ],
+  "started": 1796798494961,
+  "status": "done",
+  "target": "15",
+  "title": "Crate Trick Shot",
+  "updated": 1796804417194,
+  "verify": {
+    "action": true,
+    "plays": true,
+    "summary": "1080x1920 H.264 at 30 fps with AAC audio, 359 frames that decode cleanly; voiceover in sync (0 ms lag); the kick, the crate scatter and all three reactions are in frame with clear motion.",
+    "sync": true
+  },
+  "voice": "am_michael",
+  "worker_log": [
+    "Claimed job; installed bpy/sherpa-onnx; fetched and verified the studio kit (19 asset parts + code)",
+    "Voiceover: Kokoro am_michael, 10.15 s, 3 lines. Video runs 11.97 s (1.8 s tail); the 15 s target is longer than the voiceover allows",
+    "Plan: backyard golden hour; hero walks toward camera from a 4-row crate tower and points at the viewer; turns to line up, runs up and kicks a high lob (contact on 'tower'); ball lands right as shot 3 starts so the crates burst on 'And every single crate...'; hero turns to camera, cheers, ends on a proud pose. Camera hand-keyed per shot",
+    "Preview 1: hero slid back to his start position during idle pauses. Cause: kit compile.py emitted idle filler before the actions, using the start position. Fixed in this run's copy (idle now set at the person's real position/facing); the stored kit still has the bug. Fixed file attached as links.kit_fix",
+    "Preview 2: all beats read; added a closing 'proud' pose; final render at 50% res x 4 samples, upscaled to 1080x1920 (per WORKER.md)",
+    "Final render: the contact frames (6.5-6.8 s) were smeared by motion blur because the camera's pan toward the ball started before the foot hit it (previews render without motion blur, so it did not show). Added a steady camera key at 6.85 s and re-rendered frames 180-226 only",
+    "Verify: check.py all ok (plays, sync 0 ms, 5/5 actions in frame with motion). episode.py uploaded as episode_py.txt (the store refuses .py)"
+  ]
+}

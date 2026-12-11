@@ -1,0 +1,145 @@
+{
+  "contents": "assets: 8 Rocketbox characters, 44 Poly Haven props, 12 PBR textures, 2 HDRIs, a dog; code: lib/ (Blender helpers), rt/ (scene runtime: sets, people, actions, camera, render), director/ (tts, compile, render, mix, finish, check, PLANNING.md, WORKER.md)",
+  "kit": {
+    "assets": {
+      "bytes": 74328442,
+      "parts": [
+        {
+          "bytes": 4000000,
+          "id": "6607856c0af23c8561550bd8c1aab37f",
+          "sha256": "9216e9f6c474164347f49ce98039819a2f2b8f7a0be13bfc756b104fc8145ee9"
+        },
+        {
+          "bytes": 4000000,
+          "id": "5cbaa26b1a2a7cf0acfff130e065a3d4",
+          "sha256": "b94a9dee8456203d69fc0f1bba9376216e0dd002a0c951ae184bad946209085f"
+        },
+        {
+          "bytes": 4000000,
+          "id": "c431ab36ecfa9ea73057b72efe2aaae9",
+          "sha256": "18f497657c9567516ca7e31ce85d4519aa999ae187d5d01700bbc1b3f66fc369"
+        },
+        {
+          "bytes": 4000000,
+          "id": "f50be6c4011947a3936ef56a5c54ec34",
+          "sha256": "907686cc60c763431c093f1b0bc9eeba446afbbeecc3e8c359d2445bd90238c4"
+        },
+        {
+          "bytes": 4000000,
+          "id": "278d7bf0ccfe36e95f7dea6ab85fb7df",
+          "sha256": "cb49d53de5f89e656e869aa30a66d147ff52eadf307911c3441b13991488dc41"
+        },
+        {
+          "bytes": 4000000,
+          "id": "a58429ed5911a3359a5703e591aa88db",
+          "sha256": "1774f34df206e2399d8dccf50f5b794ebe4e4619922a87cad46d05e735945e34"
+        },
+        {
+          "bytes": 4000000,
+          "id": "5ad6e97b9ea421fca93a7c4e2ea6de92",
+          "sha256": "99b6885b470f8ac3fa94948f2e5b77926055456cd1407d4bce5dc72526896406"
+        },
+        {
+          "bytes": 4000000,
+          "id": "0ac93a846c8b5559d558fa8352aa2f0c",
+          "sha256": "8c252e3faed2dfbb902619ecd3275ad3719ef609cef23ec9a8915022b3047278"
+        },
+        {
+          "bytes": 4000000,
+          "id": "78ca22d1f4132f04a40d10dfdeef708c",
+          "sha256": "ce8af569cff832e364cc51651ed155c3d20f00f9579cf14ee31635374f7f9f11"
+        },
+        {
+          "bytes": 4000000,
+          "id": "32ca9d884cc6ca382e65947dc5f215a4",
+          "sha256": "68b8e0ab111a023d99005a818c27802d005ceeee0831f41945a910f33f617a12"
+        },
+        {
+          "bytes": 4000000,
+          "id": "148206950ae7eb16a6502b199b44dd9c",
+          "sha256": "d3bf0d31713c486ef1d4fc6d9396c919af1a239b55a8dce54c7fa37eb01c997f"
+        },
+        {
+          "bytes": 4000000,
+          "id": "c7ab358885032f8985cfbec33b78bcf9",
+          "sha256": "4392ec24b1866a3aad62fcc7e9c41f87a54d8a6601702afa96f436d4de3208f5"
+        },
+        {
+          "bytes": 4000000,
+          "id": "55f692318bb19e3a604e1c94e0a04701",
+          "sha256": "114ea64d0af099dbf2d5bd84b4453db0fa1f6d698af7bbfaff38ef68130ef745"
+        },
+        {
+          "bytes": 4000000,
+          "id": "10c399b2721a9fd65d4790e6bdd1eb25",
+          "sha256": "7badfa60e4aefec9008aeb3b9ee422bb88fc483de5d0ba51aee304d7aaaee3b0"
+        },
+        {
+          "bytes": 4000000,
+          "id": "9bb90d83e0e751df7fc2231aa4bdb596",
+          "sha256": "4d04e0c4cb5c930d6bd8ec1cdeb801cd2ef5563b339c763975f6a71b84320dd6"
+        },
+        {
+          "bytes": 4000000,
+          "id": "87527dc50d36075fc17f9214d5f1506e",
+          "sha256": "d180e308342ad289f1d59604e4ae71157786f94efc2b6338a43e685100eec029"
+        },
+        {
+          "bytes": 4000000,
+          "id": "c2b5aa2df57d2469c91b0c2982cb2f3b",
+          "sha256": "ce0fe86062c83f684f46f0b20f57d95aaff09e85e64fd866bdb690fea8357555"
+        },
+        {
+          "bytes": 4000000,
+          "id": "a18ecb024e69607fc99e370b68f7bdda",
+          "sha256": "fe13fd64c43aacb2192e28a54ff124b1d599b0b035591438333367294cabbd9d"
+        },
+        {
+          "bytes": 2328442,
+          "id": "06645cd3e853e744d338b7f790ac1a48",
+          "sha256": "3798a215a5766a26e19951b2a3aed6a015f295c54fc08ea6de4f11b205d68d92"
+        }
+      ],
+      "sha256": "9cbe1287d97d82e36987330b45f161b8e80b2763c7331721885e1a78a2bf0182"
+    },
+    "code": {
+      "bytes": 112693,
+      "parts": [
+        {
+          "bytes": 112693,
+          "id": "5748d8ea23ae467f68c57932e5bfb5b3",
+          "sha256": "fcd2cd12757a60ae97e7362fced7a26221912df4dad6bebd95539d18bcaecd5f"
+        }
+      ],
+      "sha256": "fcd2cd12757a60ae97e7362fced7a26221912df4dad6bebd95539d18bcaecd5f"
+    }
+  },
+  "runpod": {
+    "api": "https://api.runpod.io/v2",
+    "approval": "per_video",
+    "cloud": "SECURE",
+    "gpu_prefs": [
+      "NVIDIA GeForce RTX 4090",
+      "NVIDIA L40S",
+      "NVIDIA RTX 6000 Ada Generation",
+      "NVIDIA GeForce RTX 5090",
+      "NVIDIA RTX PRO 4500 Blackwell",
+      "NVIDIA L40",
+      "NVIDIA A40",
+      "NVIDIA RTX A6000"
+    ],
+    "image": "python:3.13-slim-bookworm",
+    "note": "No standing approval: Philip approves the GPU model, count and $/hr on the Studio Jobs page for each video.",
+    "quality": {
+      "final": "100 % (1080x1920), 48 samples, motion blur",
+      "preview": "35 % every 3rd frame, 12 samples, no motion blur"
+    }
+  },
+  "updated": "2026-12-09",
+  "version": "studio-worker 2.0 (app environment, RunPod GPU, per-video approval)",
+  "worker_md": "c461b82f7a0bf958d7e00390b78ffddc",
+  "worker_md_md5": "a8ed40e423e7fce2d6af1af1cecf10bd",
+  "worker_md_note": "Dec 9: added section P (patch jobs: re-render frames of an existing video from a packaged scene). Steps 0-12 unchanged.",
+  "worker_md_prev": "350a66223b3d27853fffd85b3ee55034",
+  "worker_trigger": "trig_01VCeLQKhx5CCRptjiQR6XMQ"
+}

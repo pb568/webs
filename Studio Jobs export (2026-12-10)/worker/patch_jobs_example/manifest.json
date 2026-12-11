@@ -1,0 +1,112 @@
+{
+ "kind": "patch",
+ "title": "Bull Charge v2 fix",
+ "what": "Re-render the frames changed by Philip's three v1 notes (57 s whip-pan + cut blur, 34 s face fill light, 50 s push-in) so they can replace v1's frames.",
+ "source": "Philip's Mac, channel2 folder: episodes/bull (scene.py assembled from the part files), lib/, and every asset the scene loads (bull, dog, 2 Rocketbox people, 16 Poly Haven models incl. the 3 trees, 6 PBR textures, 2 HDRIs). Packaged unchanged.",
+ "scene_md5": "fcdd1e6bfd09fd0afd083036a713e256",
+ "blender": {
+  "mac_v1": "Blender 5.2.3 LTS",
+  "pod": "bpy==5.2.3 (the kit's agent installs it)"
+ },
+ "renderer": "EEVEE on the GPU (BLENDER_EEVEE, set by the scene itself). v1's look needs EEVEE: a Cycles or software-EEVEE pod cannot match it.",
+ "settings": {
+  "res_pct": 100,
+  "resolution": "1080x1920",
+  "samples": 24,
+  "motion_blur": true,
+  "shutter": 0.5,
+  "motion_blur_steps": 2,
+  "view_transform": "Khronos PBR Neutral",
+  "output": "JPEG quality 95, f%04d.jpg",
+  "note": "all set inside the scene; the render command only passes pct 100 and samples 24, never --nomb"
+ },
+ "frames": "948-1061,1424-1603,1669-1766",
+ "frame_count": 392,
+ "test_frame": 1670,
+ "test_frame_why": "inside the 1669-1766 range, where the camera differs from v1 by under a millimetre: the frame should look the same as v1's frame 1670 rendered on the Mac, so it is a clean match check",
+ "nframes_video": 1767,
+ "package": {
+  "file": "bullfix_ch2.tgz",
+  "sha256": "3c275bf151e31782224d1f611ef0244ba53e43aab233a7e3e851ab5b161ebdd0",
+  "bytes": 331383117,
+  "parts": [
+   {
+    "name": "bullfix_ch2_00.woff2",
+    "bytes": 29360128,
+    "sha256": "b9d86d83bd4bcdfcd5fa5e8399c7a9f60099906074c053c3738ef6916b647c24",
+    "id": "0d9f34fe154ee3519582a749c498c9d0"
+   },
+   {
+    "name": "bullfix_ch2_01.woff2",
+    "bytes": 29360128,
+    "sha256": "58645ea96f83858ab39e027c3741e89e79ef76a1ecd8a5c63cc195c93bd395f9",
+    "id": "d98c9daffd050bfba3c1f5fbf47e7a6e"
+   },
+   {
+    "name": "bullfix_ch2_02.woff2",
+    "bytes": 29360128,
+    "sha256": "ce2c91c284e4d3b64bf8ec287570bf38e0d2c666e10a107a2d1080729b3a77e9",
+    "id": "af358290e31d19bea695a961b0830da5"
+   },
+   {
+    "name": "bullfix_ch2_03.woff2",
+    "bytes": 29360128,
+    "sha256": "901cbbdbf40e858411eab43736cdb132119e8e606dd06325c4381d93dfb8da65",
+    "id": "bd91ede4cd3cefea416190ada1aa7bbc"
+   },
+   {
+    "name": "bullfix_ch2_04.woff2",
+    "bytes": 29360128,
+    "sha256": "b26cc8dc75ed9d8a6d7087d8fa60b7ce002bacffa33f9da6b0ea8af10132f755",
+    "id": "5a1664c4acd6d01bec745328b7b2b2a1"
+   },
+   {
+    "name": "bullfix_ch2_05.woff2",
+    "bytes": 29360128,
+    "sha256": "3da5567be220ee934341a2c645359c5b8203cc899d5bbc757bed661e5f4fb864",
+    "id": "ce34ea5fa4e25bc5bba01436ef5ef57d"
+   },
+   {
+    "name": "bullfix_ch2_06.woff2",
+    "bytes": 29360128,
+    "sha256": "0c2098900a379d874a253091742b8fb8b66b616f77ada341a2f2df4c6dbc01dd",
+    "id": "871f32e10b8d49cb8ef222e3369f77ab"
+   },
+   {
+    "name": "bullfix_ch2_07.woff2",
+    "bytes": 29360128,
+    "sha256": "854613b643d6a77064e4f743f8ba1bb63438aea3e79d52d25b62141bfc230672",
+    "id": "14a3f986a64e0eb3eea682e4e333ee01"
+   },
+   {
+    "name": "bullfix_ch2_08.woff2",
+    "bytes": 29360128,
+    "sha256": "8f00fc0c0d86301f4054ba88782ed51e80e713cecf94c948a4b186a9be02d430",
+    "id": "ee17f82456d81ac6b518378194daaf92"
+   },
+   {
+    "name": "bullfix_ch2_09.woff2",
+    "bytes": 29360128,
+    "sha256": "17b6735f0b9427a4c792f4b5d356d0163834e1d73eb32b80c6d48092dd49735a",
+    "id": "b6b91c42ab3b325edcbe788335589d9b"
+   },
+   {
+    "name": "bullfix_ch2_10.woff2",
+    "bytes": 29360128,
+    "sha256": "b4cf969e51c293b2d53720903a1bfd79db05a94205d2b739c3be3590303327ce",
+    "id": "352641219e80232de187c0dc4f61d507"
+   },
+   {
+    "name": "bullfix_ch2_11.woff2",
+    "bytes": 8421709,
+    "sha256": "cff0fbe0f137c502b9d90f4d03e1ec5a2fb0831956356b98d5f00763eda493ce",
+    "id": "3024f7800faf6c83eae60de79f25d6bc"
+   }
+  ]
+ },
+ "job_files": {
+  "scene.py": "bullfix_scene.txt",
+  "bullfix_pod.py": "bullfix_pod.txt",
+  "manifest.json": "this file"
+ }
+}
